@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Heart Animation Config</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ui-panel">
+    <div class="ui-header">Heart Animation Config</div>
+    <div class="ui-subheader">Controls</div>
+    <div class="ui-row">
+      <label>
+        Heart Color
+        <input type="color" id="colorPicker" value="#00ff4a" />
+      </label>
+      <label>
+        Particle Color
+        <input type="color" id="particleColorPicker" value="#00fff0" />
+      </label>
+    </div>
+    <div class="ui-row">
+      <label>
+        Brush
+        <select id="brushSelect">
+          <option value="soft">Soft</option>
+          <option value="sharp">Sharp</option>
+          <option value="glow" selected>Glow</option>
+        </select>
+      </label>
+      <label>
+        Particles <span id="particleCountValue">5,000</span>
+        <input type="range" id="particleCount" min="100" max="10000" step="100" value="10000" />
+      </label>
+      <label>
+        Motion
+        <select id="motionSelect">
+          <option value="drift" selected>Drift</option>
+          <option value="sketch">Sketch</option>
+        </select>
+      </label>
+    </div>
+    <div class="ui-row ui-actions">
+      <button id="resetButton" type="button">Erase Hearts</button>
+      <button id="respawnButton" type="button">Respawn Particles</button>
+    </div>
+  </div>
+  <div class="ui-tab" id="toggleControls" role="button" aria-pressed="false" tabindex="0">
+    <span>Controls</span>
+  </div>
+  <canvas id="canvas"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
